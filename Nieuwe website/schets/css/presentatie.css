@@ -1,0 +1,4 @@
+@import url(stijl.css);
+body{background:#241e57;color:#fff;padding:0;min-height:100vh;display:flex;flex-direction:column}
+.pbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;padding:16px 28px}.pbar h1{font-size:1.35rem;margin-right:auto}.pbar fieldset{display:flex;gap:6px}.pbar button{min-height:44px;padding:0 18px;border:2px solid #5a53a0;border-radius:99px;background:none;color:#fff;font:700 1rem var(--head)}.pbar button:hover{border-color:#fff}.pbar button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--ink)}
+.podium{flex:1;position:relative;overflow:hidden;min-height:420px}.toestel{position:absolute;left:50%;top:0;transform-origin:0 0;background:#0d0a26;border-radius:34px;padding:14px;box-shadow:0 30px 80px rgb(0 0 0/.5)}.toestel iframe{display:block;border:0;border-radius:22px;background:#fff}

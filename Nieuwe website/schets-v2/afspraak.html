@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afspraak maken | Podo Rosien</title>
+<meta name="description" content="Vraag in vier korte stappen een afspraak aan bij Podo Rosien.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="css/stijl.css">
+<script src="js/gegevens.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body class="wizard">
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<header class="top"><a class="logo" href="index.html"><img src="img/merk.webp" width="168" height="168" alt="">Podo Rosien</a><nav aria-label="Hoofdmenu"><a href="index.html">Klachten</a><a href="index.html#behandelingen">Behandelingen</a><a href="index.html#regelen">Kosten</a><a href="index.html#team">Team</a></nav><button class="zoekknop" type="button" data-zoek aria-label="Zoeken"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button><a class="b" href="afspraak.html">Afspraak maken</a></header>
+<main id="inhoud">
+<div class="wiz"><form id="afspraak" action="#" method="post"><div class="voort" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="sr" id="stapnr" aria-live="polite"></p>
+<fieldset class="stp"><legend>Waarvoor kom je?</legend><div class="ops "><label><input type="radio" name="reden" value="Nieuwe afspraak" required><span>Nieuwe afspraak<small>Ik kom voor het eerst of heb een nieuwe klacht</small></span></label><label><input type="radio" name="reden" value="Controle" required><span>Controle<small>Ik ben al bekend bij de praktijk</small></span></label><label><input type="radio" name="reden" value="Aanpassing zolen" required><span>Aanpassing zolen<small>Mijn zolen zitten niet goed</small></span></label><label><input type="radio" name="reden" value="Iets anders" required><span>Iets anders<small>We overleggen het aan de telefoon</small></span></label></div></fieldset>
+<fieldset class="stp"><legend>Waar wil je terecht?</legend><div class="ops k2"><label><input type="radio" name="plaats" value="Maakt niet uit" required><span>Maakt niet uit</span></label><label><input type="radio" name="plaats" value="Assen, Madridstraat" required><span>Assen, Madridstraat<small>Madridstraat 17</small></span></label><label><input type="radio" name="plaats" value="Assen, Kloosterveen" required><span>Assen, Kloosterveen<small>Transportweg 8</small></span></label><label><input type="radio" name="plaats" value="Assen, Overcingel" required><span>Assen, Overcingel<small>Stationsstraat 38</small></span></label><label><input type="radio" name="plaats" value="Assen-Noord" required><span>Assen-Noord<small>Molenstraat 262</small></span></label><label><input type="radio" name="plaats" value="Gieten" required><span>Gieten<small>Alleen preventieve voetzorg</small></span></label><label><input type="radio" name="plaats" value="Rolde" required><span>Rolde<small>Zuides 50</small></span></label><label><input type="radio" name="plaats" value="Appelscha" required><span>Appelscha<small>Alleen preventieve voetzorg</small></span></label></div></fieldset>
+<fieldset class="stp"><legend>Wanneer mogen we je bellen?</legend><div class="ops "><label><input type="radio" name="moment" value="Ochtend" required><span>Ochtend<small>Tussen 8.30 en 12.00 uur</small></span></label><label><input type="radio" name="moment" value="Middag" required><span>Middag<small>Tussen 13.00 en 16.30 uur</small></span></label><label><input type="radio" name="moment" value="Maakt niet uit" required><span>Maakt niet uit</span></label></div></fieldset>
+<fieldset class="stp"><legend>Wie mogen we bellen?</legend><label class="vd">Naam<input name="naam" required maxlength="100" autocomplete="name"></label><label class="vd">Telefoonnummer<input name="telefoon" type="tel" required minlength="10" maxlength="20" pattern="[0-9+ \-]+" autocomplete="tel"></label><label class="akk"><input type="checkbox" required><span>Ik ga akkoord met de <a href="#schets">privacyverklaring</a>.</span></label></fieldset>
+<div class="stp klaar" hidden><h1 tabindex="-1">Zo ziet de bevestiging eruit</h1><p>Dit is een schets, er is niets verstuurd. In de echte versie belt de praktijk je om de afspraak te plannen.</p><dl><div><dt>Waarvoor</dt><dd data-v="reden"></dd></div><div><dt>Locatie</dt><dd data-v="plaats"></dd></div><div><dt>Bellen</dt><dd data-v="moment"></dd></div><div><dt>Telefoon</dt><dd data-v="telefoon"></dd></div></dl><a class="b" href="index.html">Terug naar de start</a></div>
+<p class="fout" role="alert"></p><div class="stuur"><button class="b vor" type="button" hidden>Vorige</button><button class="b vlg" type="submit">Volgende</button></div></form><div class="foto"><img src="img/dsc00764-900.webp" srcset="img/dsc00764-480.webp 480w, img/dsc00764-900.webp 900w, img/dsc00764-1400.webp 1400w" sizes="38vw" width="1400" height="1895" alt="Medewerker loopt met een kind aan de hand door de gang van de praktijk" loading="lazy" decoding="async"></div></div>
+</main>
+
+<nav class="tabbar" aria-label="Snelmenu"><button type="button" data-zoek><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg>Zoeken</button><a href="index.html#regelen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10.5h9M4 13.7h8"/></svg>Kosten</a><a href="tel:+31592345948"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.2A2 2 0 0 1 4.5 3h3l2 5-2.5 1.5a13 13 0 0 0 6.5 6.5L15 13.5z"/></svg>Bellen</a><a class="hoofd" href="afspraak.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg>Afspraak</a></nav>
+<dialog id="zoek" aria-label="Zoeken"><div class="zh"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg><input id="q" type="search" placeholder="Bijvoorbeeld: hielpijn" aria-label="Zoek op klacht, behandeling of vraag" autocomplete="off" maxlength="60"><button class="sluit" type="button" aria-label="Sluiten"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="zr" aria-live="polite"></div></dialog>
+<template id="pijl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></template>
+<p class="toast" role="status" hidden></p>
+</body>
+</html>
